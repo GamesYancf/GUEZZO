@@ -1,0 +1,50 @@
+[
+  {
+    "key": "portfolio1",
+    "src": "assets/images/portfolio1.svg",
+    "caption": "Design Elegante - Mãos",
+    "alt": "Design Elegante - Mãos",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "key": "portfolio2",
+    "src": "assets/images/portfolio2.svg",
+    "caption": "Design Sofisticado - Pés",
+    "alt": "Design Sofisticado - Pés",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "key": "portfolio3",
+    "src": "assets/images/portfolio3.svg",
+    "caption": "Arte Premium - Mãos",
+    "alt": "Arte Premium - Mãos",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "key": "portfolio4",
+    "src": "assets/images/portfolio1.svg",
+    "caption": "Criação Exclusiva - Pés",
+    "alt": "Criação Exclusiva - Pés",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "key": "portfolio5",
+    "src": "assets/images/portfolio2.svg",
+    "caption": "Estilo Moderno - Mãos",
+    "alt": "Estilo Moderno - Mãos",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "key": "portfolio6",
+    "src": "assets/images/portfolio3.svg",
+    "caption": "Design Colorido - Pés",
+    "alt": "Design Colorido - Pés",
+    "width": 1200,
+    "height": 800
+  }
+]
